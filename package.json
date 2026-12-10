@@ -12,6 +12,11 @@
     "styled-components": "^6.1.2",
     "web-vitals": "^2.1.4"
   },
+  "overrides": {
+    "sockjs@0.3.24": {
+      "websocket-driver": "0.8.3"
+    }
+  },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
